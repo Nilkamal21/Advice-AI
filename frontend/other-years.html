@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CPIS – Other Years</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Guided Mode – 2nd / 3rd / 4th Year</h1>
+  <p>Clear actions, no confusion</p>
+</header>
+
+<div class="form-container">
+
+  <label>Academic Year</label>
+  <select id="year">
+    <option>2nd Year</option>
+    <option>3rd Year</option>
+    <option>4th Year</option>
+  </select>
+
+  <label>Domain</label>
+  <select id="domain">
+    <option>Web Development</option>
+    <option>Backend Development</option>
+    <option>Data Science</option>
+    <option>AI / ML</option>
+    <option>Cyber Security</option>
+  </select>
+
+  <label>Skill Level</label>
+  <select id="skillLevel">
+    <option>Weak</option>
+    <option>Average</option>
+    <option>Comfortable</option>
+  </select>
+
+  <label>Aptitude Level</label>
+  <select id="aptitudeLevel">
+    <option>Low</option>
+    <option>Average</option>
+    <option>High</option>
+  </select>
+
+  <label>Projects Count</label>
+  <select id="projectsCount">
+    <option>0</option>
+    <option>1</option>
+    <option>2</option>
+    <option>3+</option>
+  </select>
+
+  <label>Project Quality</label>
+  <select id="projectQuality">
+    <option>Tutorial-based</option>
+    <option>Modified tutorial</option>
+    <option>Self-built</option>
+  </select>
+
+  <label>Practice Consistency</label>
+  <select id="practiceConsistency">
+    <option>Rarely</option>
+    <option>Weekly</option>
+    <option>Almost daily</option>
+  </select>
+
+  <label>Internship Done?</label>
+  <select id="internship">
+    <option>No</option>
+    <option>Yes</option>
+  </select>
+
+  <label>Interview Exposure</label>
+  <select id="interviewExposure">
+    <option>Never</option>
+    <option>Few</option>
+    <option>Many</option>
+  </select>
+
+  <button onclick="submitOtherYears()">Get Guidance</button>
+
+</div>
+
+<div class="result-container hidden" id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

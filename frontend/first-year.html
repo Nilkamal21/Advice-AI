@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CPIS – First Year</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>First Year – Exploration Mode</h1>
+  <p>No pressure. Just explore.</p>
+</header>
+
+<div class="form-container">
+
+  <label>Have you decided a domain?</label>
+  <select id="domainStatus" onchange="toggleInterestQuestions()">
+    <option>Not yet decided</option>
+    <option>Decided</option>
+  </select>
+
+  <div id="chosenDomainBox" class="hidden">
+    <label>Chosen Domain</label>
+    <select id="chosenDomain">
+      <option>Web Development</option>
+      <option>Data Science</option>
+      <option>AI / ML</option>
+      <option>Cyber Security</option>
+      <option>UI/UX Design</option>
+    </select>
+  </div>
+
+  <label>Any coding experience?</label>
+  <select id="codingExperience">
+    <option>No</option>
+    <option>Yes</option>
+  </select>
+
+  <label>Languages tried (if any)</label>
+  <input id="codingLanguages" placeholder="Python, C, Java" />
+
+  <label>How do you like learning?</label>
+  <select id="learningStyle">
+    <option>By watching videos</option>
+    <option>By building things</option>
+    <option>By reading</option>
+  </select>
+
+  <!-- Interest Questions -->
+  <div id="interestQuestions">
+    <h3>Interest Questions</h3>
+
+    <label>I enjoy understanding how websites or apps work</label>
+    <select id="q1"><option>Agree</option><option>Neutral</option><option>Disagree</option></select>
+
+    <label>I like working with numbers or data</label>
+    <select id="q2"><option>Agree</option><option>Neutral</option><option>Disagree</option></select>
+
+    <label>I am curious about hacking or security</label>
+    <select id="q3"><option>Agree</option><option>Neutral</option><option>Disagree</option></select>
+
+    <label>I enjoy creative design work</label>
+    <select id="q4"><option>Agree</option><option>Neutral</option><option>Disagree</option></select>
+
+    <label>I like logical problem solving</label>
+    <select id="q5"><option>Agree</option><option>Neutral</option><option>Disagree</option></select>
+  </div>
+
+  <button onclick="submitFirstYear()">Get Guidance</button>
+
+</div>
+
+<div class="result-container hidden" id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

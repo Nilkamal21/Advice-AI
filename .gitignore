@@ -1,0 +1,7 @@
+# Python cache
+__pycache__/
+backend/__pycache__/
+backend/career/
+# Environment variables
+.env
+backend/.env
